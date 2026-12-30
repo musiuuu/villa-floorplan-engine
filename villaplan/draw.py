@@ -69,7 +69,7 @@ def _outline(msp, points, layer):
 
 
 def _door(msp, line):
-    (x1, y1), (x2, y2) = line.coords
+    (x1, y1), (x2, y2) = sorted(line.coords)  # hinge at the lower or left end, so the leaf closes over the opening
     r = line.length
     horizontal = abs(y1 - y2) < 1e-6
     tip = (x1, y1 + r) if horizontal else (x1 + r, y1)

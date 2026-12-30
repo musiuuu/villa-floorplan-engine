@@ -45,7 +45,7 @@ def build(rooms: list[Placed], entrance: bool) -> dict:
         start = LineString([line.interpolate(0.4), line.interpolate(0.4 + MAIN_DOOR)])
         doors.append(start)
     openings = unary_union([o.buffer(OUTER + 0.01, cap_style="flat") for o in doors + windows])
-    return {"rooms": by, "outline": outline, "walls": walls.difference(openings), "doors": doors, "windows": windows}
+    return {"rooms": by, "outline": outline, "walls": walls.intersection(outline).difference(openings), "doors": doors, "windows": windows}
 
 
 def problems(rooms: list[Placed], width: float, depth: float) -> list[str]:

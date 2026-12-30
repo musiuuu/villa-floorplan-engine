@@ -90,6 +90,15 @@ def test_openings_cut_the_walls(brief, layout):
     assert all(g["walls"].intersection(o).length < 1e-6 for o in g["doors"] + g["windows"])
 
 
+def test_door_leaves_close_over_their_openings(drawing, brief, layout):
+    arcs = {(round(a.dxf.center.x, 3), round(a.dxf.center.y, 3), round(a.dxf.radius, 3))
+            for a in ezdxf.readfile(drawing).modelspace().query('ARC[layer=="A-DOOR"]')}
+    for i, f in enumerate(brief.floors):
+        for d in build(layout[f.name], entrance=i == 0)["doors"]:
+            x, y = min(d.coords)
+            assert (round(x + brief.side + i * (brief.plot_width + 6), 3), round(y + brief.front, 3), round(d.length, 3)) in arcs
+
+
 def test_pdf_is_written(drawing):
     pdf = drawing.with_suffix(".pdf")
     to_pdf(drawing, pdf)

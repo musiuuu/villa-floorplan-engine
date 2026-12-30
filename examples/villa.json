@@ -1,32 +1,32 @@
 {
   "plot": {"width": 18, "depth": 25},
   "setbacks": {"front": 4, "rear": 3, "side": 2},
-  "core": [5, 7, 4, 5],
+  "core": [0, 6, 4, 5],
   "floors": [
     {"name": "Ground floor", "width": 14, "depth": 17, "rooms": [
-      {"name": "Hall", "min_area": 14, "max_area": 40, "min_side": 2},
-      {"name": "Majlis", "min_area": 30, "max_area": 45, "min_side": 5, "window": true},
-      {"name": "Living", "min_area": 35, "max_area": 55, "min_side": 5, "window": true},
-      {"name": "Dining", "min_area": 18, "max_area": 32, "min_side": 4, "window": true},
-      {"name": "Kitchen", "min_area": 15, "max_area": 26, "min_side": 3, "window": true},
-      {"name": "Laundry", "min_area": 6, "max_area": 14, "min_side": 2, "opens_to": "Kitchen"},
-      {"name": "Guest WC", "min_area": 4, "max_area": 10, "min_side": 2}
+      {"name": "Hall", "min_area": 14, "max_area": 44, "min_side": 2},
+      {"name": "Majlis", "min_area": 30, "max_area": 60, "min_side": 5, "window": true},
+      {"name": "Living", "min_area": 35, "max_area": 70, "min_side": 5, "window": true},
+      {"name": "Dining", "min_area": 18, "max_area": 40, "min_side": 4, "window": true},
+      {"name": "Kitchen", "min_area": 15, "max_area": 32, "min_side": 3, "window": true},
+      {"name": "Laundry", "min_area": 6, "max_area": 18, "min_side": 2, "opens_to": "Kitchen"},
+      {"name": "Guest WC", "min_area": 4, "max_area": 12, "min_side": 2}
     ]},
     {"name": "First floor", "width": 14, "depth": 17, "rooms": [
-      {"name": "Hall", "min_area": 14, "max_area": 40, "min_side": 2},
-      {"name": "Master bedroom", "min_area": 25, "max_area": 40, "min_side": 4.5, "window": true},
-      {"name": "Master bath", "min_area": 8, "max_area": 16, "min_side": 2.5, "window": true, "opens_to": "Master bedroom"},
-      {"name": "Bedroom 2", "min_area": 18, "max_area": 30, "min_side": 4, "window": true},
-      {"name": "Bedroom 3", "min_area": 18, "max_area": 30, "min_side": 4, "window": true},
-      {"name": "Bath", "min_area": 6, "max_area": 12, "min_side": 2},
-      {"name": "Family room", "min_area": 25, "max_area": 50, "min_side": 4.5, "window": true}
+      {"name": "Hall", "min_area": 14, "max_area": 44, "min_side": 2},
+      {"name": "Master bedroom", "min_area": 25, "max_area": 50, "min_side": 4.5, "window": true},
+      {"name": "Master bath", "min_area": 8, "max_area": 20, "min_side": 2.5, "window": true, "opens_to": "Master bedroom"},
+      {"name": "Bedroom 2", "min_area": 18, "max_area": 40, "min_side": 4, "window": true},
+      {"name": "Bedroom 3", "min_area": 18, "max_area": 40, "min_side": 4, "window": true},
+      {"name": "Bath", "min_area": 6, "max_area": 16, "min_side": 2},
+      {"name": "Family room", "min_area": 25, "max_area": 65, "min_side": 4.5, "window": true}
     ]},
-    {"name": "Annex", "width": 10, "depth": 12, "rooms": [
-      {"name": "Hall", "min_area": 8, "max_area": 24, "min_side": 2},
-      {"name": "Guest room", "min_area": 18, "max_area": 32, "min_side": 4, "window": true},
-      {"name": "Guest bath", "min_area": 5, "max_area": 10, "min_side": 2, "opens_to": "Guest room"},
-      {"name": "Store", "min_area": 6, "max_area": 16, "min_side": 2},
-      {"name": "Studio", "min_area": 18, "max_area": 40, "min_side": 3.5, "window": true}
+    {"name": "Annex", "width": 10, "depth": 11, "rooms": [
+      {"name": "Hall", "min_area": 8, "max_area": 44, "min_side": 2},
+      {"name": "Guest room", "min_area": 18, "max_area": 36, "min_side": 4, "window": true},
+      {"name": "Guest bath", "min_area": 5, "max_area": 12, "min_side": 2, "opens_to": "Guest room"},
+      {"name": "Store", "min_area": 6, "max_area": 18, "min_side": 2},
+      {"name": "Studio", "min_area": 18, "max_area": 44, "min_side": 3.5, "window": true}
     ]}
   ]
 }
